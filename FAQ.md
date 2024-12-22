@@ -63,5 +63,4 @@ id | created_at | created_by | version | name | description | lat | lng | street
 </body>
 </html>
 
-eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJoZWxtdXRAYmlsZHVuZ3NhZ2VudGVuLmNvbSIsImV4cCI6MTczNDk1ODM2N30.u18O9PwZggGlhOxKZni2XJYyt2U5aCNFXqZFV5ahEl8
 
