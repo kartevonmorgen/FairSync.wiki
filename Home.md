@@ -59,7 +59,8 @@ As the usage of the AI consumes quite a lot of Energy, you need to get a token, 
 The first function is the possibility to import Data into the ofDB/ Kartevonmorgen.org by a csv file.
 
 **CSV-Format**
-Please use exactly these headline-names:
+Please use exactly these headline-names in your csv (Format: UTF-8, fieldseperator: ,)
+Als Dezimaltrennzeichen der lat/lng muss "." gewählt werden!!!
 <html>
 <body>
 
