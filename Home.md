@@ -44,7 +44,12 @@ Your Instance of FairSync just writes in your own "main" logfile, but you are ab
 
 ![grafik](https://github.com/user-attachments/assets/887a3483-a646-4b43-adc2-221e09d575b8)
 
+### Duplicate Checker
+You have two possible duplicate checker
+1. "Dump Checker" has a mathematical model to calculate the geographical distance and the letter-distance of the Title between two entries. Its fast, cheap and roughly ok ("Cafe Burg" and "Burg-Cafe" have quite a long distance in the title, would not be recognized as duplicates)
+2. The "Llama Checker" is much more advanced in comparing the titles and short descriptions of entries as it is using AI. Especially if the title contain Categories, which are not part of the official name, it can distinguish it and still find duplicates. (i.E. "Cafe Burg" has a category "Cafe" in the Title. The AI-Checker will anderstand that both names are the same)
 
+As the usage of the AI consumes quite a lot of Energy, you need to get a token, or an own AI-Server, which we are happy to offer you by a little fee.
 
 
 ## Functions
