@@ -1,0 +1,1 @@
+[WE-Community for Update & Exchange](https://wechange.de/project/fairsync) | [Issue, Bugs & Improvements](https://github.com/orgs/kartevonmorgen/projects/23) | [Karte von morgen](https://www.kartevonmorgen.org/)
