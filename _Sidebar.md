@@ -1,0 +1,1 @@
+[Code on Codeberg](https://codeberg.org/slowtec/fairsync)
