@@ -1,5 +1,6 @@
 Welcome to the FairSync wiki! 
 Here we document the usage of the tool for Endusers (Map-Moderators)
+The FairSync is online https://fairsync.de/ but password protected, as it is quite a powerfull mass-import tool.
 
 # Purpose
 FairSync is a tool to connect Maps. Mainly developed in partnership with the [MapofTomorrow.org](http://mapoftomorrow.org/), it should connect maps with places for the social-ecological transformation. 
