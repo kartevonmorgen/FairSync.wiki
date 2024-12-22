@@ -29,15 +29,18 @@ If you have no Pilot rights yet, register there AND write to helmut at Kartevonm
 ![grafik](https://github.com/user-attachments/assets/5f70b952-a4f4-46d7-831d-8c8b3dbed830)
 
 #### Logfiles
-The FairSync Tool logs all changes for later extensions for automatical updates, if activated.
+The FairSync Tool logs all changes, if activated, to have all data for undo-actions and for automatical updates, when implemented later.
 
-To activate the logging, you need to creat a log-file under https://logs.fairsync.de/#
+To activate the logging, you need to create a log-file under https://logs.fairsync.de/#
+
+![grafik](https://github.com/user-attachments/assets/6d927bfb-4067-4067-accc-ffd4117aa44d)
+
 The default is https://logs.fairsync.de/v0/logs/fairsync.csv
 
 
 `Where to get the toke for the logfile from???`
 
-Your Instance of FairSync just writes in your own "main" logfile, but you are able to read logfiles from other plattforms and check for contradicting interpretations of duplicates. (get colourd in red)
+Your Instance of FairSync just writes in your own "main" logfile, but you are able to read logfiles from other platforms and check for contradicting interpretations of duplicates. (unlogical connections get colourd in red)
 
 ![grafik](https://github.com/user-attachments/assets/887a3483-a646-4b43-adc2-221e09d575b8)
 
